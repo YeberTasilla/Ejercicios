@@ -24,7 +24,7 @@ def serie(n):
 def salida(n):
     terminos = serie(n)
     print(f"\nLos {n} primeros términos de la serie son: ")
-    print("Numeros")
+    print("Numeros: ")
     print(terminos)
 
 # invocación de funciones 
