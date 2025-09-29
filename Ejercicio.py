@@ -1,10 +1,12 @@
 def ingreso():
     while True:
         n = int(input("Ingrese el número de términos: "))
+        print("O de dos cifras")
         if (n >= 1):
             return n
         else:
             print("Ingrese un número mayor o igual a 1")
+            print("el numero que sea positivo")
     
 def serie(n):
     lista = []
@@ -27,4 +29,4 @@ def salida(n):
 # invocación de funciones 
 n = ingreso()
 salida(n)
-#"mi primer cambio de GIT"
+#"Cambio realizado"
